@@ -22,3 +22,11 @@ index.html 아래쪽 `<script>` 안의 `CONFIG` 한 곳만 바꾸면 됩니다.
 - `preview` — 공식 승인 후 `false`로 바꾸면 "미리보기" 문구가 사라짐
 
 비어 있는 항목은 "준비 중"으로만 표시되고 버튼은 나타나지 않습니다.
+
+## 2026-12-20 · v3 사진 + 2×2 버튼 첫 화면
+- 첫 화면 설명 문단을 빼고 벨라님이 직접 찍은 크루즈 사진(img/hero.jpg, 위치 정보 제거)을 넣음
+- 제목: "소유하지 않아도, 풍요롭게 누릴 수 있는 삶." + 한 줄 소개 + Own Less. Experience More.
+- 버튼 4개를 하얀 2×2 타일로 바꿔 휴대폰 첫 화면 안에 들어오게 함 (누르면 아래에 안내가 펼쳐짐)
+- 헤더 부제: GLOBAL TRAVEL & LIFESTYLE COMMUNITY
+- 아래쪽에 "CRUISE CLUB의 진짜 역할" 소개 그림 추가 (TRAVEL · LIFESTYLE → COMMUNITY · CONNECTION)
+- 카카오톡 공유 미리보기 이미지(img/og.jpg) 추가

@@ -3,74 +3,82 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-<meta name="theme-color" content="#faf7f2" />
+<meta name="theme-color" content="#ffffff" />
 <meta name="description" content="CRUISE CLUB — 소유하지 않아도 충분히 누리는 삶. Own Less. Experience More." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="CRUISE CLUB | Own Less. Experience More." />
 <meta property="og:description" content="소유하지 않아도 충분히 누리는 삶. 여행과 사람을 연결하는 글로벌 커뮤니티." />
+<meta property="og:image" content="https://kbellalee4808-star.github.io/cruiseclub_global/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
 <meta property="og:url" content="https://kbellalee4808-star.github.io/cruiseclub_global/" />
+<link rel="preload" as="image" href="img/hero.jpg" />
 <title>CRUISE CLUB | Own Less. Experience More.</title>
 <style>
 :root{
   --navy:#14294a;--ink:#22344d;--muted:#6c7787;--gold:#b08d55;--gold-soft:#f1e8d8;
-  --ivory:#faf7f2;--line:#ebe4d8;--white:#fff;--radius:16px;
+  --bg:#ffffff;--soft:#f7f5f1;--line:#ebe6dd;--white:#fff;--radius:16px;
   --font:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Hiragino Sans","PingFang SC","Microsoft YaHei","Malgun Gothic","Segoe UI",Roboto,sans-serif;
   --serif:Georgia,"Times New Roman",serif;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;overflow-x:clip}
-body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere;-webkit-tap-highlight-color:transparent;min-height:100dvh}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere;-webkit-tap-highlight-color:transparent;min-height:100dvh}
 html[lang="ja"] body,html[lang="zh-CN"] body{word-break:normal}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
 :focus-visible{outline:3px solid #d8b878;outline-offset:2px;border-radius:10px}
-.wrap{width:100%;max-width:680px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left)) 0 max(16px,env(safe-area-inset-right))}
+.wrap{width:100%;max-width:640px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left)) 0 max(16px,env(safe-area-inset-right))}
 
 /* header */
-.top{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
-.top-in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
-.brand{display:flex;flex-direction:column;line-height:1.15;min-width:0}
-.brand b{font-size:15px;letter-spacing:.2em;color:var(--navy);font-weight:800;white-space:nowrap}
-.brand small{font-family:var(--serif);font-style:italic;font-size:11.5px;color:var(--gold);letter-spacing:.02em;margin-top:3px;white-space:nowrap}
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding-top:env(safe-area-inset-top)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px}
+.brand{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.brand b{font-size:19px;letter-spacing:.02em;color:var(--navy);font-weight:800;white-space:nowrap}
+.brand small{font-size:9.5px;color:var(--muted);letter-spacing:.07em;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lang{position:relative;flex:none}
-.lang-btn{display:flex;align-items:center;gap:6px;height:40px;padding:0 10px;border:1px solid var(--line);border-radius:999px;background:var(--white);font-size:12px;font-weight:700;color:var(--navy)}
+.lang-btn{display:flex;align-items:center;gap:5px;height:44px;padding:0 8px;border-radius:999px;font-size:12px;font-weight:700;color:var(--navy)}
 .lang-btn .flag{font-size:18px;line-height:1}
 .lang-btn .car{font-size:9px;color:var(--muted)}
-.lang-menu{position:absolute;right:0;top:46px;width:176px;max-width:calc(100vw - 32px);background:var(--white);border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 40px rgba(20,41,74,.12);padding:6px;margin:0;list-style:none}
+.lang-menu{position:absolute;right:0;top:48px;width:176px;max-width:calc(100vw - 32px);background:var(--white);border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 40px rgba(20,41,74,.12);padding:6px;margin:0;list-style:none}
 .lang-menu[hidden]{display:none}
 .lang-menu button{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:0 10px;border-radius:10px;font-size:14px;color:var(--ink)}
-.lang-menu button:hover{background:var(--ivory)}
+.lang-menu button:hover{background:var(--soft)}
 .lang-menu button[aria-checked="true"]{background:var(--gold-soft);font-weight:700;color:var(--navy)}
 .lang-menu .flag{font-size:18px}
 
-/* intro */
-.intro{padding:34px 0 22px}
-.kicker{font-size:11px;font-weight:800;letter-spacing:.2em;color:var(--gold);margin:0 0 10px;text-transform:uppercase}
-.intro h1{font-size:25px;line-height:1.42;letter-spacing:-.03em;color:var(--navy);margin:0 0 12px;font-weight:750}
-.intro p{margin:0;color:var(--muted);font-size:14.5px}
-.motto{display:flex;align-items:center;gap:10px;margin-top:18px;font-family:var(--serif);font-style:italic;color:var(--gold);font-size:15px}
-.motto:before{content:"";width:28px;height:1px;background:var(--gold);flex:none}
+/* hero */
+.hero{padding:6px 0 0}
+.photo{margin:0;border-radius:20px;overflow:hidden;background:#dfe9f2;height:clamp(128px,23dvh,300px)}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero h1{font-size:24px;line-height:1.36;letter-spacing:-.03em;color:var(--navy);margin:16px 0 6px;font-weight:750}
+.hero .desc{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+.motto{margin:8px 0 0;font-family:var(--serif);font-style:italic;color:var(--gold);font-size:14.5px}
 
-/* menu cards */
-.menu{display:flex;flex-direction:column;gap:12px;padding:6px 0 30px}
-.hint{font-size:12.5px;color:var(--muted);margin:0 0 2px}
-.item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;scroll-margin-top:76px;transition:border-color .2s,box-shadow .2s}
-.item.open{border-color:#dccaa8;box-shadow:0 10px 30px rgba(20,41,74,.06)}
-.card-btn{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;width:100%;min-height:76px;padding:16px 16px 16px 18px}
-.num{font-family:var(--serif);font-size:15px;color:var(--gold);width:26px}
-.ct{display:block;font-size:16.5px;font-weight:750;color:var(--navy);letter-spacing:-.02em;line-height:1.4}
-.cs{display:block;font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.5}
-.chev{width:30px;height:30px;border-radius:50%;background:var(--ivory);display:grid;place-items:center;color:var(--gold);font-size:13px;transition:transform .25s}
-.item.open .chev{transform:rotate(180deg)}
-.panel{padding:2px 18px 22px;border-top:1px solid var(--line)}
+/* tiles */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px 0 22px}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:8px;min-height:82px;padding:13px 14px 14px;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);transition:border-color .2s,background .2s,box-shadow .2s}
+.tile .num{font-family:var(--serif);font-size:13px;color:var(--gold)}
+.tile .tt{font-size:15px;font-weight:700;color:var(--navy);line-height:1.4;letter-spacing:-.02em;padding-right:14px}
+.tile .arr{position:absolute;right:12px;top:12px;color:#c9b38b;font-size:13px;transition:transform .2s}
+.tile:active{background:var(--soft)}
+.tile.active{border-color:var(--navy);box-shadow:0 8px 24px rgba(20,41,74,.08)}
+.tile.active .arr{transform:rotate(90deg);color:var(--navy)}
+
+/* panels */
+.panel{background:var(--white);border:1px solid #dccaa8;border-radius:var(--radius);padding:4px 18px 22px;margin:0 0 22px;scroll-margin-top:70px;box-shadow:0 10px 30px rgba(20,41,74,.06)}
 .panel[hidden]{display:none}
-.blk{padding-top:20px}
+.phead{display:flex;align-items:center;gap:10px;padding:14px 0 12px;border-bottom:1px solid var(--line)}
+.phead .num{font-family:var(--serif);color:var(--gold);font-size:14px}
+.phead h2{flex:1;margin:0;font-size:17px;color:var(--navy);letter-spacing:-.02em;line-height:1.4}
+.close{width:42px;height:42px;border-radius:50%;background:var(--soft);color:var(--muted);display:grid;place-items:center;font-size:14px;flex:none}
+.blk{padding-top:18px}
 .blk h3{font-size:15px;color:var(--navy);margin:0 0 6px;letter-spacing:-.01em}
 .blk p{margin:0;font-size:14px;color:var(--muted)}
 .blk p+p{margin-top:8px}
 
 /* video */
-.video{margin-top:12px;border-radius:14px;overflow:hidden;background:#f4efe6;border:1px solid var(--line)}
+.video{margin-top:12px;border-radius:14px;overflow:hidden;background:var(--soft);border:1px solid var(--line)}
 .video-ph{display:flex;align-items:center;gap:14px;width:100%;padding:16px;min-height:84px}
 .play{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--white);color:var(--gold);font-size:15px;box-shadow:0 4px 14px rgba(176,141,85,.18)}
 .video-ph b{display:block;font-size:14px;color:var(--navy);line-height:1.4}
@@ -80,22 +88,19 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .frame{position:relative;width:100%;aspect-ratio:16/9;background:#000}
 .frame iframe,.frame video{position:absolute;inset:0;width:100%;height:100%;border:0}
 
-/* chips */
 .chip{display:inline-flex;align-items:center;gap:7px;margin-top:10px;padding:6px 12px;border-radius:999px;background:#f3eee5;color:#7d7363;font-size:12.5px;font-weight:600;line-height:1.4}
 .chip:before{content:"";width:6px;height:6px;border-radius:50%;background:#cdb489;flex:none}
 
-/* link rows */
 .rows{display:flex;flex-direction:column;gap:8px;margin-top:12px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;min-height:56px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--ivory)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;min-height:56px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
 .row b{display:block;font-size:14.5px;color:var(--navy);line-height:1.4}
 .row small{display:block;font-size:12px;color:var(--muted);line-height:1.45}
 .row .go{color:var(--gold);font-size:14px}
-.row:active,.day-btn:active,.card-btn:active{background:#f6f1e7}
-.note{margin-top:12px;font-size:12px;line-height:1.65;color:#8a8273;background:#fbf8f2;border-left:2px solid #dcc59b;padding:8px 12px;border-radius:0 8px 8px 0}
+.row:active,.day-btn:active{background:#f1ede5}
+.note{margin-top:12px;font-size:12px;line-height:1.65;color:#8a8273;background:#fbf9f5;border-left:2px solid #dcc59b;padding:8px 12px;border-radius:0 8px 8px 0}
 
-/* days */
 .days{display:flex;flex-direction:column;gap:8px;margin-top:12px}
-.day{border:1px solid var(--line);border-radius:12px;background:var(--ivory);overflow:hidden}
+.day{border:1px solid var(--line);border-radius:12px;background:var(--soft);overflow:hidden}
 .day-btn{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;width:100%;min-height:58px;padding:10px 14px}
 .dtag{font-size:11px;font-weight:800;letter-spacing:.08em;color:#fff;background:var(--navy);border-radius:8px;padding:5px 8px;white-space:nowrap}
 .day-btn b{display:block;font-size:14px;color:var(--navy);line-height:1.4}
@@ -113,36 +118,59 @@ ul.dots{margin-top:10px}
 ul.dots li{position:relative;padding:4px 0 4px 16px;font-size:13.5px;line-height:1.6;color:var(--ink)}
 ul.dots li:before{content:"";position:absolute;left:2px;top:13px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
 
-/* buttons */
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;margin-top:14px;padding:12px 16px;border-radius:12px;font-size:14.5px;font-weight:700;text-align:center}
 .btn.navy{background:var(--navy);color:#fff}
 .btn.line{border:1px solid #d6c3a0;color:var(--navy);background:var(--white)}
 
+/* role diagram */
+.role{padding:18px 0 34px;border-top:1px solid var(--line)}
+.role h2{font-size:18px;color:var(--navy);margin:14px 0 14px;letter-spacing:-.02em}
+.rbox{border:1px solid var(--line);border-radius:20px;padding:14px;background:var(--white)}
+.rtop{background:var(--soft);border-radius:14px;padding:18px 14px;text-align:center}
+.rtop b{display:block;font-size:20px;color:var(--navy);letter-spacing:.01em}
+.rtop small{display:block;font-size:10px;letter-spacing:.08em;color:var(--muted);margin-top:2px}
+.rtop p{margin:8px 0 0;font-size:14px;color:var(--ink)}
+.ico{display:block;margin:0 auto 6px;width:24px;height:24px;stroke:var(--navy);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rarrow{text-align:center;color:var(--gold);font-size:15px;line-height:1;padding:9px 0}
+.rpair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rcard{border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center}
+.rcard b{display:block;font-size:14px;color:var(--navy);letter-spacing:.04em}
+.rcard span{display:block;font-size:12.5px;color:var(--muted);line-height:1.5;margin-top:4px}
+.rcomm{border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
+.rcomm b{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--navy);letter-spacing:.04em}
+.rcomm b .ico{display:inline-block;margin:0;width:20px;height:20px}
+.rcomm span{display:block;font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:6px}
+
 /* footer */
-.foot{border-top:1px solid var(--line);padding:24px 0 calc(34px + env(safe-area-inset-bottom));color:#8b8f97;font-size:11.5px;line-height:1.75}
-.foot b{display:block;color:var(--navy);letter-spacing:.2em;font-size:12px;margin-bottom:6px}
+.foot{border-top:1px solid var(--line);background:var(--soft);padding:22px 0 calc(32px + env(safe-area-inset-bottom));color:#8b8f97;font-size:11.5px;line-height:1.75}
+.foot b{display:block;color:var(--navy);letter-spacing:.12em;font-size:12px;margin-bottom:6px}
 .foot p{margin:0 0 6px}
 .toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);background:var(--navy);color:#fff;font-size:13px;padding:11px 16px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.18);z-index:50}
 .toast[hidden]{display:none}
 
 @media (min-width:760px){
   .top-in{min-height:68px}
-  .brand b{font-size:16px}
-  .intro{padding:52px 0 28px}
-  .intro h1{font-size:30px}
-  .card-btn{min-height:84px;padding:18px 20px 18px 22px}
-  .panel{padding:2px 22px 24px}
-  .ct{font-size:17.5px}
-  .row:hover,.card-btn:hover,.day-btn:hover{background:#fbf8f2}
-}
-@media (max-width:340px){
-  .brand b{font-size:13.5px;letter-spacing:.16em}
+  .brand b{font-size:21px}
   .brand small{font-size:10.5px}
-  .intro h1{font-size:22px}
-  .card-btn{gap:10px;padding:14px 12px 14px 14px}
-  .num{width:22px;font-size:14px}
-  .ct{font-size:15.5px}
-  .panel{padding:2px 14px 18px}
+  .photo{height:300px}
+  .hero h1{font-size:30px}
+  .tile{min-height:96px;padding:16px 18px}
+  .tile .tt{font-size:16px}
+  .tile:hover{border-color:#cdbb98}
+  .row:hover,.day-btn:hover{background:#f3f0ea}
+  .panel{padding:4px 24px 26px}
+}
+@media (max-width:350px){
+  .brand b{font-size:17px}
+  .brand small{font-size:8.5px;letter-spacing:.04em}
+  .top-in{min-height:52px}
+  .hero h1{font-size:20px;margin-top:12px;margin-bottom:4px}
+  .hero .desc{font-size:12.5px;line-height:1.55}
+  .motto{font-size:13px;margin-top:4px}
+  .tiles{gap:8px;padding-top:12px}
+  .tile{min-height:66px;gap:4px;padding:10px 12px 11px}
+  .tile .tt{font-size:14px}
+  .panel{padding:4px 14px 18px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -152,7 +180,7 @@ ul.dots li:before{content:"";position:absolute;left:2px;top:13px;width:5px;heigh
   <div class="wrap top-in">
     <a class="brand" href="./" aria-label="CRUISE CLUB">
       <b>CRUISE CLUB</b>
-      <small>Own Less. Experience More.</small>
+      <small>GLOBAL TRAVEL &amp; LIFESTYLE COMMUNITY</small>
     </a>
     <div class="lang">
       <button class="lang-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
@@ -169,24 +197,23 @@ ul.dots li:before{content:"";position:absolute;left:2px;top:13px;width:5px;heigh
 </header>
 
 <main class="wrap">
-  <section class="intro">
-    <p class="kicker">Welcome to Cruise Club</p>
+  <section class="hero">
+    <figure class="photo"><img src="img/hero.jpg" alt="" width="1200" height="938" fetchpriority="high" /></figure>
     <h1 data-t="heroTitle"></h1>
-    <p data-t="heroDesc"></p>
+    <p class="desc" data-t="heroDesc"></p>
+    <p class="motto">Own Less. Experience More.</p>
   </section>
 
-  <nav class="menu" aria-label="Main">
-    <p class="hint" data-t="hint"></p>
+  <nav class="tiles" aria-label="Main">
+    <button class="tile" type="button" data-sec="first" aria-expanded="false" aria-controls="first"><span class="num">01</span><span class="tt" data-t="t1"></span><span class="arr" aria-hidden="true">→</span></button>
+    <button class="tile" type="button" data-sec="membership" aria-expanded="false" aria-controls="membership"><span class="num">02</span><span class="tt" data-t="t2"></span><span class="arr" aria-hidden="true">→</span></button>
+    <button class="tile" type="button" data-sec="together" aria-expanded="false" aria-controls="together"><span class="num">03</span><span class="tt" data-t="t3"></span><span class="arr" aria-hidden="true">→</span></button>
+    <button class="tile" type="button" data-sec="lifestyle" aria-expanded="false" aria-controls="lifestyle"><span class="num">04</span><span class="tt" data-t="t4"></span><span class="arr" aria-hidden="true">→</span></button>
+  </nav>
 
-    <!-- 01 -->
-    <article class="item" id="first">
-      <button class="card-btn" type="button" aria-expanded="false" aria-controls="p-first" data-sec="first">
-        <span class="num">01</span>
-        <span><span class="ct" data-t="m1t"></span><span class="cs" data-t="m1s"></span></span>
-        <span class="chev" aria-hidden="true">▼</span>
-      </button>
-      <div class="panel" id="p-first" hidden>
-        <div class="blk">
+  <section class="panel" id="first" hidden>
+    <div class="phead"><span class="num">01</span><h2 data-t="m1t"></h2><button class="close" type="button" data-close data-t-aria="close">✕</button></div>
+    <div class="blk">
           <h3 data-t="p1aboutT"></h3>
           <p data-t="p1about"></p>
           <div class="video" data-video="welcome" data-vt="v1t" data-vs="v1s"></div>
@@ -209,18 +236,10 @@ ul.dots li:before{content:"";position:absolute;left:2px;top:13px;width:5px;heigh
             </div>
           </div>
         </div>
-      </div>
-    </article>
-
-    <!-- 02 -->
-    <article class="item" id="membership">
-      <button class="card-btn" type="button" aria-expanded="false" aria-controls="p-membership" data-sec="membership">
-        <span class="num">02</span>
-        <span><span class="ct" data-t="m2t"></span><span class="cs" data-t="m2s"></span></span>
-        <span class="chev" aria-hidden="true">▼</span>
-      </button>
-      <div class="panel" id="p-membership" hidden>
-        <div class="blk">
+  </section>
+  <section class="panel" id="membership" hidden>
+    <div class="phead"><span class="num">02</span><h2 data-t="m2t"></h2><button class="close" type="button" data-close data-t-aria="close">✕</button></div>
+    <div class="blk">
           <p data-t="p2intro"></p>
           <div class="video" data-video="membership" data-vt="v2t" data-vs="v2s"></div>
         </div>
@@ -235,18 +254,10 @@ ul.dots li:before{content:"";position:absolute;left:2px;top:13px;width:5px;heigh
           </div>
           <p class="note" data-t="hubNote"></p>
         </div>
-      </div>
-    </article>
-
-    <!-- 03 -->
-    <article class="item" id="together">
-      <button class="card-btn" type="button" aria-expanded="false" aria-controls="p-together" data-sec="together">
-        <span class="num">03</span>
-        <span><span class="ct" data-t="m3t"></span><span class="cs" data-t="m3s"></span></span>
-        <span class="chev" aria-hidden="true">▼</span>
-      </button>
-      <div class="panel" id="p-together" hidden>
-        <div class="blk"><p data-t="p3intro"></p></div>
+  </section>
+  <section class="panel" id="together" hidden>
+    <div class="phead"><span class="num">03</span><h2 data-t="m3t"></h2><button class="close" type="button" data-close data-t-aria="close">✕</button></div>
+    <div class="blk"><p data-t="p3intro"></p></div>
         <div class="blk">
           <h3 data-t="s1t"></h3>
           <p data-t="s1d"></p>
@@ -264,18 +275,10 @@ ul.dots li:before{content:"";position:absolute;left:2px;top:13px;width:5px;heigh
           <ul class="dots" data-list="s3list"></ul>
           <button class="btn line" type="button" id="shareBtn" data-t="shareBtn"></button>
         </div>
-      </div>
-    </article>
-
-    <!-- 04 -->
-    <article class="item" id="lifestyle">
-      <button class="card-btn" type="button" aria-expanded="false" aria-controls="p-lifestyle" data-sec="lifestyle">
-        <span class="num">04</span>
-        <span><span class="ct" data-t="m4t"></span><span class="cs" data-t="m4s"></span></span>
-        <span class="chev" aria-hidden="true">▼</span>
-      </button>
-      <div class="panel" id="p-lifestyle" hidden>
-        <div class="blk">
+  </section>
+  <section class="panel" id="lifestyle" hidden>
+    <div class="phead"><span class="num">04</span><h2 data-t="m4t"></h2><button class="close" type="button" data-close data-t-aria="close">✕</button></div>
+    <div class="blk">
           <p data-t="p4intro"></p>
           <div class="video" data-video="lifestyle" data-vt="v3t" data-vs="v3s"></div>
         </div>
@@ -286,9 +289,35 @@ ul.dots li:before{content:"";position:absolute;left:2px;top:13px;width:5px;heigh
           <p class="note" data-t="academyNote"></p>
           <p class="note" data-t="p4disc"></p>
         </div>
+  </section>
+
+  <section class="role">
+    <h2 data-t="roleTitle"></h2>
+    <div class="rbox">
+      <div class="rtop">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
+        <b>CRUISE CLUB</b>
+        <small>GLOBAL TRAVEL &amp; LIFESTYLE COMMUNITY</small>
+        <p data-t="roleLine"></p>
       </div>
-    </article>
-  </nav>
+      <div class="rarrow" aria-hidden="true">⇅</div>
+      <div class="rpair">
+        <div class="rcard">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15l1.6 4.2c.2.5.7.8 1.2.8h12.4c.5 0 1-.3 1.2-.8L21 15H3z"/><path d="M6 15v-4h12v4M9 11V7h6v4M12 7V4"/></svg>
+          <b>TRAVEL</b><span data-t="travelD"></span>
+        </div>
+        <div class="rcard">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>
+          <b>LIFESTYLE</b><span data-t="lifeD"></span>
+        </div>
+      </div>
+      <div class="rarrow" aria-hidden="true">↓</div>
+      <div class="rcomm">
+        <b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.9.3 5 2.6 5 5.8"/></svg>COMMUNITY · CONNECTION</b>
+        <span data-t="commD"></span>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="foot">
@@ -329,9 +358,19 @@ var FLAGS = { ko:'🇰🇷', en:'🇺🇸', ja:'🇯🇵', zh:'🇨🇳' };
 
 var T = {
 ko:{
+  close:'닫기',
+  commD:'멤버십 자료 · 경험 나누기 · 친구 소개 · Zoom 미팅 · 선택형 파트너 교육',
+  lifeD:'여행하며 일하는 삶에 도전하는 사람',
+  travelD:'여행을 즐기는 사람',
+  roleLine:'여행과 사람, 그리고 새로운 가능성을 연결합니다.',
+  roleTitle:'CRUISE CLUB의 진짜 역할',
+  t4:'여행하며 일하는 삶',
+  t3:'함께 여행하고 이야기하기',
+  t2:'멤버십 제대로 누리기',
+  t1:'처음 오셨나요?',
   title:'CRUISE CLUB | Own Less. Experience More.',
-  heroTitle:'소유하지 않아도,<br>충분히 누리는 삶.',
-  heroDesc:'진정한 부유함은 무엇을 가졌느냐보다 얼마나 풍요롭게 경험하느냐에 있다고 믿어요. 크루즈 클럽은 바다 위의 특별한 공간과 식사, 공연, 새로운 사람들과의 만남을 함께 누리는 글로벌 커뮤니티입니다.',
+  heroTitle:'소유하지 않아도,<br>풍요롭게 누릴 수 있는 삶.',
+  heroDesc:'크루즈 여행을 제대로 경험하고, 새로운 사람들과 연결되며, 삶의 가능성을 넓혀가는 글로벌 커뮤니티.',
   hint:'궁금한 메뉴를 눌러 보세요',
   m1t:'처음 오셨나요?', m1s:'크루즈 클럽 소개 · 첫 일주일 안내',
   m2t:'멤버십 제대로 누리기', m2s:'혜택 이해 · 여행 준비 · 예약 방법',
@@ -379,9 +418,19 @@ ko:{
   langLabel:'언어 선택'
 },
 en:{
+  close:'Close',
+  commD:'Member resources · Shared stories · Telling a friend · Zoom meetings · Optional partner training',
+  lifeD:'People exploring a life of travel and work',
+  travelD:'People who love to travel',
+  roleLine:'We connect travel, people and new possibilities.',
+  roleTitle:'What Cruise Club really does',
+  t4:'A life of travel and work',
+  t3:'Travel & talk together',
+  t2:'Enjoy your membership',
+  t1:'New here?',
   title:'CRUISE CLUB | Own Less. Experience More.',
-  heroTitle:'You don’t have to own it<br>to enjoy it fully.',
-  heroDesc:'We believe true wealth lies less in what you own and more in how richly you live. Cruise Club is a global community that shares the spaces, dining, shows and new friendships found at sea.',
+  heroTitle:'You don’t need to own it<br>to live richly.',
+  heroDesc:'A global community that experiences cruise travel fully, connects with new people and widens what life can be.',
   hint:'Tap a menu to explore',
   m1t:'New here?', m1s:'About Cruise Club · Your first week',
   m2t:'Make the most of your membership', m2s:'Benefits · Trip preparation · Booking',
@@ -429,9 +478,19 @@ en:{
   langLabel:'Language'
 },
 ja:{
+  close:'閉じる',
+  commD:'会員資料 · 体験の共有 · 友人紹介 · Zoomミーティング · 希望者向けパートナー教育',
+  lifeD:'旅しながら働く暮らしに挑戦する人',
+  travelD:'旅を楽しむ人',
+  roleLine:'旅と人、そして新しい可能性をつなぎます。',
+  roleTitle:'クルーズクラブの本当の役割',
+  t4:'旅しながら働く暮らし',
+  t3:'一緒に旅して語り合う',
+  t2:'メンバーシップを楽しむ',
+  t1:'はじめての方へ',
   title:'CRUISE CLUB | Own Less. Experience More.',
-  heroTitle:'所有しなくても、<br>十分に楽しめる人生。',
-  heroDesc:'本当の豊かさは、何を持っているかよりも、どれだけ豊かに体験するかにあると考えています。クルーズクラブは、海の上の特別な空間や食事、ショー、新しい出会いを一緒に楽しむグローバルコミュニティです。',
+  heroTitle:'所有しなくても、<br>豊かに楽しめる人生。',
+  heroDesc:'クルーズ旅行をしっかり体験し、新しい人とつながり、人生の可能性を広げていくグローバルコミュニティ。',
   hint:'気になるメニューをタップしてください',
   m1t:'はじめての方へ', m1s:'クルーズクラブ紹介 · 最初の1週間',
   m2t:'メンバーシップを使いこなす', m2s:'特典の理解 · 旅行準備 · 予約方法',
@@ -479,9 +538,19 @@ ja:{
   langLabel:'言語'
 },
 zh:{
+  close:'关闭',
+  commD:'会员资料 · 分享经历 · 介绍朋友 · Zoom 聚会 · 自选合作伙伴培训',
+  lifeD:'尝试边旅行边工作的人',
+  travelD:'热爱旅行的人',
+  roleLine:'连接旅行、人与新的可能。',
+  roleTitle:'邮轮俱乐部的真正角色',
+  t4:'边旅行边工作',
+  t3:'一起旅行交流',
+  t2:'享受会员权益',
+  t1:'第一次来吗？',
   title:'CRUISE CLUB | Own Less. Experience More.',
-  heroTitle:'无需拥有，<br>也能尽情享受的人生。',
-  heroDesc:'我们相信，真正的富足不在于拥有多少，而在于体验得有多丰盛。邮轮俱乐部是一个共同享受海上特别空间、美食、演出与新朋友的全球社区。',
+  heroTitle:'无需拥有，<br>也能尽享丰盛人生。',
+  heroDesc:'充分体验邮轮旅行，结识新朋友，拓展人生可能性的全球社区。',
   hint:'点击感兴趣的菜单',
   m1t:'第一次来吗？', m1s:'邮轮俱乐部介绍 · 第一周指南',
   m2t:'充分享受会员权益', m2s:'了解权益 · 旅行准备 · 预订方法',
@@ -597,6 +666,7 @@ function render(){
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
   document.title = t('title');
   $$('[data-t]').forEach(function(el){ el.innerHTML = t(el.getAttribute('data-t')); });
+  $$('[data-t-aria]').forEach(function(el){ el.setAttribute('aria-label', t(el.getAttribute('data-t-aria'))); });
   $$('[data-list]').forEach(function(el){
     var arr = t(el.getAttribute('data-list')) || [];
     el.innerHTML = arr.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('');
@@ -630,14 +700,14 @@ $$('#langMenu [data-lang]').forEach(function(b){
 document.addEventListener('click', function(e){ if (!langMenu.hidden && !e.target.closest('.lang')) closeLang(); });
 document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !langMenu.hidden){ closeLang(); langBtn.focus(); } });
 
-/* ---------- main accordion ---------- */
+/* ---------- main tiles ---------- */
 var SECTIONS = ['first','membership','together','lifestyle'];
 function setOpen(id, open){
-  var item = document.getElementById(id); if (!item) return;
-  var btn = item.querySelector('.card-btn'), panel = item.querySelector('.panel');
-  item.classList.toggle('open', open);
-  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  var panel = document.getElementById(id), tile = document.querySelector('.tile[data-sec="' + id + '"]');
+  if (!panel || !tile) return;
   panel.hidden = !open;
+  tile.classList.toggle('active', open);
+  tile.setAttribute('aria-expanded', open ? 'true' : 'false');
 }
 function openSection(id, scroll){
   SECTIONS.forEach(function(s){ setOpen(s, s === id); });
@@ -648,11 +718,21 @@ function openSection(id, scroll){
     setTimeout(function(){ el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block:'start' }); }, 30);
   }
 }
-$$('.card-btn').forEach(function(btn){
-  btn.addEventListener('click', function(){
-    var id = btn.getAttribute('data-sec');
-    var isOpen = document.getElementById(id).classList.contains('open');
+$$('.tile').forEach(function(tile){
+  tile.addEventListener('click', function(){
+    var id = tile.getAttribute('data-sec');
+    var isOpen = !document.getElementById(id).hidden;
     openSection(isOpen ? null : id, !isOpen);
+  });
+});
+$$('[data-close]').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var id = btn.closest('.panel').id;
+    openSection(null, false);
+    var tile = document.querySelector('.tile[data-sec="' + id + '"]');
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.querySelector('.tiles').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block:'center' });
+    tile.focus({ preventScroll:true });
   });
 });
 
