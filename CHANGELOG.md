@@ -30,3 +30,8 @@ index.html 아래쪽 `<script>` 안의 `CONFIG` 한 곳만 바꾸면 됩니다.
 - 헤더 부제: GLOBAL TRAVEL & LIFESTYLE COMMUNITY
 - 아래쪽에 "CRUISE CLUB의 진짜 역할" 소개 그림 추가 (TRAVEL · LIFESTYLE → COMMUNITY · CONNECTION)
 - 카카오톡 공유 미리보기 이미지(img/og.jpg) 추가
+
+## 2026-12-20 · 처음 오신 분 안내 한 장 (start.html)
+- 홈 화면 바로가기 만드는 법(아이폰·안드로이드 그림 3단계) + 꼭 필요한 링크 4개(홈페이지·공식 회원 사이트·허브·웰컴 키트) + 알아둘 점
+- 홈 화면 아이콘(img/icon-*.png)과 manifest.webmanifest 추가 — 바로가기 아이콘이 크루즈 사진으로 보임
+- start.html 은 검색 노출 안 되게 noindex
