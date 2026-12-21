@@ -125,6 +125,10 @@ ul.dots li:before{content:"";position:absolute;left:2px;top:13px;width:5px;heigh
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;margin-top:14px;padding:12px 16px;border-radius:12px;font-size:14.5px;font-weight:700;text-align:center}
 .btn.navy{background:var(--navy);color:#fff}
 .btn.line{border:1px solid #d6c3a0;color:var(--navy);background:var(--white)}
+.session{margin-top:16px;padding:14px;border-radius:14px;background:var(--gold-soft)}
+.session b{display:block;font-size:14.5px;color:var(--navy)}
+.session .when{margin:2px 0 6px!important;color:var(--navy)!important;font-weight:600;font-size:13.5px!important}
+.session .btn{margin-top:12px}
 
 /* role diagram */
 .role{padding:18px 0 34px;border-top:1px solid var(--line)}
@@ -278,6 +282,12 @@ ul.dots li:before{content:"";position:absolute;left:2px;top:13px;width:5px;heigh
           <p data-t="s3d"></p>
           <ul class="dots" data-list="s3list"></ul>
           <button class="btn line" type="button" id="shareBtn" data-t="shareBtn"></button>
+          <div class="session">
+            <b data-t="sessT"></b>
+            <p class="when" data-t="sessWhen"></p>
+            <p data-t="sessD"></p>
+            <div id="sessionSpace"></div>
+          </div>
         </div>
   </section>
   <section class="panel" id="lifestyle" hidden>
@@ -350,6 +360,7 @@ var CONFIG = {
     lifestyle: ''    // 04 여행하며 일하는 라이프스타일 소개
   },
   zoomUrl: '',       // 03 주간 멤버 미팅 Zoom 주소 (https://...zoom.us/...)
+  sessionZoomUrl: 'https://us06web.zoom.us/j/83560307332?pwd=CTaXnS3WjZyea0rhgK0a2a0xjfYw6p.1', // 03 화요일 밤 9시 멤버십 설명회 Zoom — 줌 비밀번호를 바꾸면 새 초대 링크로 이 줄만 교체
   shareSpaceUrl: '', // 03 여행 경험 공유 공간 주소 (승인된 공개 공간이 생기면)
   meetingSchedule: { ko:'', en:'', ja:'', zh:'' }, // 예: '매주 화요일 저녁 9시 (한국 시간)'
   hubUrl: 'https://kbellalee4808-star.github.io/cruiseclub_hub/',
@@ -362,6 +373,7 @@ var FLAGS = { ko:'🇰🇷', en:'🇺🇸', ja:'🇯🇵', zh:'🇨🇳' };
 
 var T = {
 ko:{
+  sessT:'화요일 멤버십 설명회', sessWhen:'매주 화요일 밤 9시 (한국 시간) · Zoom · 무료', sessD:'궁금해하는 친구가 있다면 직접 설명하기보다, 화요일 설명회에 함께 초대해 보세요.', sessBtn:'Zoom 설명회 입장하기',
   close:'닫기',
   commD:'멤버십 자료 · 경험 나누기 · 친구 소개 · Zoom 미팅 · 선택형 파트너 교육',
   lifeD:'여행하며 일하는 삶에 도전하는 사람',
@@ -422,6 +434,7 @@ ko:{
   langLabel:'언어 선택'
 },
 en:{
+  sessT:'Tuesday membership session', sessWhen:'Every Tuesday, 9 PM (Korea time) · Zoom · Free (in Korean)', sessD:'If a friend is curious, invite them to join the Tuesday session with you.', sessBtn:'Join the Zoom session',
   close:'Close',
   commD:'Member resources · Shared stories · Telling a friend · Zoom meetings · Optional partner training',
   lifeD:'People exploring a life of travel and work',
@@ -482,6 +495,7 @@ en:{
   langLabel:'Language'
 },
 ja:{
+  sessT:'火曜日のメンバーシップ説明会', sessWhen:'毎週火曜日 夜9時（韓国時間）· Zoom · 無料（韓国語）', sessD:'興味を持った友人がいれば、火曜日の説明会に一緒に招待してみてください。', sessBtn:'Zoom説明会に参加',
   close:'閉じる',
   commD:'会員資料 · 体験の共有 · 友人紹介 · Zoomミーティング · 希望者向けパートナー教育',
   lifeD:'旅しながら働く暮らしに挑戦する人',
@@ -542,6 +556,7 @@ ja:{
   langLabel:'言語'
 },
 zh:{
+  sessT:'周二会员说明会', sessWhen:'每周二晚上9点（韩国时间）· Zoom · 免费（韩语）', sessD:'如果朋友感兴趣，可以邀请他们一起参加周二说明会。', sessBtn:'进入 Zoom 说明会',
   close:'关闭',
   commD:'会员资料 · 分享经历 · 介绍朋友 · Zoom 聚会 · 自选合作伙伴培训',
   lifeD:'尝试边旅行边工作的人',
@@ -655,6 +670,10 @@ function renderCommunity(){
   z.innerHTML = isHttps(CONFIG.zoomUrl)
     ? '<a class="btn navy" href="' + esc(CONFIG.zoomUrl.trim()) + '" target="_blank" rel="noopener">' + esc(t('zoomBtn')) + '</a>'
     : '<span class="chip">' + esc(t('zoomSoon')) + '</span>';
+  var ss = $('#sessionSpace');
+  ss.innerHTML = isHttps(CONFIG.sessionZoomUrl)
+    ? '<a class="btn navy" href="' + esc(CONFIG.sessionZoomUrl.trim()) + '" target="_blank" rel="noopener">' + esc(t('sessBtn')) + '</a>'
+    : '';
   var s = $('#shareSpace');
   s.innerHTML = isHttps(CONFIG.shareSpaceUrl)
     ? '<a class="btn line" href="' + esc(CONFIG.shareSpaceUrl.trim()) + '" target="_blank" rel="noopener">' + esc(t('shareOpen')) + '</a>'
