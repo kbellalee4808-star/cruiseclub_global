@@ -75,14 +75,14 @@ setInterval(()=>{if(profile?.status==='approved')setMemberWatermark()},60000);
 let monthGranted=false;
 function monthPassScreen(){
  removeWatermark();app.className='';
- const month=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'numeric'}).format(new Date());
+ const month=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',month:'numeric'}).format(new Date());
  const loc={
  ko:['월 암호를 입력해주세요','이번 달 기항지 암호','입장하기','회원별 인증 및 관리자 승인 후 이용 가능합니다.','암호가 일치하지 않아요. 담당 리더에게 확인해 주세요.','로그아웃'],
  en:['Enter your monthly password','Port-of-call password','Continue','Email verification and manual approval are required.','Incorrect password or try again later.','Sign out'],
  ja:['月のパスワードを入力してください','今月の寄港地パスワード','入室する','メール認証・管理者承認が必要です。','パスワードを確認してください。','ログアウト'],
  zh:['请输入本月密码','本月停靠港密码','进入','需邮箱认证及管理员批准。','密码不正确或请稍后重试。','退出']
  }[lang]||['월 암호를 입력해주세요','이번 달 기항지 암호','입장하기','회원별 인증 및 관리자 승인 후 이용 가능합니다.','암호가 일치하지 않아요.','로그아웃'];
- const heading=lang==='ko'?month+loc[0]:month+loc[0];
+ const heading=lang==='ko'?month+loc[0]:(lang==='en'?'Month '+month+' · '+loc[0]:month+' · '+loc[0]);
  app.innerHTML='<div class="eyebrow">CRUISE CLUB · PRIVATE ACCESS</div><div class="card"><h1>'+esc(heading)+'</h1><p>'+esc(loc[3])+'</p><form id="ccMonthForm"><div class="formrow"><label for="ccMonthlySecret">'+esc(loc[1])+'</label><input id="ccMonthlySecret" name="secret" type="password" autocomplete="off" inputmode="text" minlength="2" maxlength="80" required placeholder="••••••"></div><button type="submit" class="btn full">'+esc(loc[2])+'</button></form><p id="feedback" class="error" role="status"></p><button type="button" class="btn light" id="monthOut">'+esc(loc[5])+'</button></div>';
  document.getElementById('monthOut').onclick=logout;
  document.getElementById('ccMonthForm').addEventListener('submit',async e=>{
